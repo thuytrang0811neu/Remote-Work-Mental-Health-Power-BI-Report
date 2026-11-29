@@ -60,3 +60,6 @@ CALCULATE([High Stress Rate],REMOVEFILTERS(Impact_of_Remote_Work_on_Mental_Healt
 - `Remote Work - Mental Health.pbix`: full report (open with Power BI Desktop)
 - `Executive_Dashboard.pdf`: one-page dashboard
 - `images/`: screenshots of each page
+
+## Author
+[Thùy Trang] · [thuytrang0811.neu@gmail.com]
