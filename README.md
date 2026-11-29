@@ -57,6 +57,6 @@ CALCULATE([High Stress Rate],REMOVEFILTERS(Impact_of_Remote_Work_on_Mental_Healt
 - No statistical significance tests were run.
 
 ## Files
-- `RemoteWork_MentalHealth.pbix`: full report (open with Power BI Desktop)
+- `Remote Work - Mental Health.pbix`: full report (open with Power BI Desktop)
 - `Executive_Dashboard.pdf`: one-page dashboard
 - `images/`: screenshots of each page
